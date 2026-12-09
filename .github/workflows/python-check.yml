@@ -36,7 +36,7 @@ jobs:
 
       - name: Run offline repository contract tests with coverage
         shell: pwsh
-        run: python -m coverage run --source=. -m unittest discover -s tests -v
+        run: python -m coverage run --branch --source=. -m unittest discover -s tests -v
 
       - name: Generate Cobertura report
         run: python -m coverage xml --include="voiceflow.py,voiceflow_app/*"
