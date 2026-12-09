@@ -2,6 +2,8 @@
 
 # VoiceFlow
 
+**ZeTer** · [Portfolio](https://github.com/zeter1/zeter1) · [Website](https://dkoles.com/) · [Releases (check status)](https://github.com/zeter1/VoiceFlow/releases) · [Changelog](CHANGELOG.md)
+
 **VoiceFlow** is an offline speech-to-text application for Windows built with Python and `faster-whisper`. It listens to the microphone, recognizes speech locally, and inserts confirmed text fragments directly into whichever input field currently has focus.
 
 The application does not require an OpenAI API key for speech recognition. After the selected model is downloaded, transcription runs locally on the computer.
