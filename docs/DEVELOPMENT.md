@@ -29,6 +29,8 @@ python -m unittest discover -s tests -v
 # Architecture 2.2 import boundaries: tests/test_repository_contract.py
 ~~~
 
+GitHub Actions измеряет покрытие строк `voiceflow.py` и `voiceflow_app/` этим набором тестов. После успешной проверки отчёт Cobertura `coverage.xml` доступен в артефакте `zeter-coverage` на странице запуска. Для покрытия `main` выбирайте запуск события `push` с нужным SHA коммита. Микрофон, горячие клавиши и распознавание проверяются отдельно на Windows.
+
 ## Evidence по типу изменения
 
 - text/parsers: targeted unit + full offline suite;
