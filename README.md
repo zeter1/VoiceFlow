@@ -2,8 +2,6 @@
 
 # VoiceFlow
 
-![VoiceFlow — ZeTer](docs/branding/zeter-portfolio.svg)
-
 **ZeTer** · [Портфолио](https://github.com/zeter1/zeter1) · [Сайт](https://dkoles.com/) · [Релизы (проверить статус)](https://github.com/zeter1/VoiceFlow/releases) · [История изменений](CHANGELOG.md)
 
 **VoiceFlow** — офлайн-приложение для голосового ввода текста в Windows на Python и `faster-whisper`. Оно слушает микрофон, локально распознаёт речь и вставляет подтверждённые фрагменты прямо в то поле ввода, которое находится в фокусе.
